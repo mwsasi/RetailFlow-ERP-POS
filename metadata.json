@@ -1,0 +1,7 @@
+{
+  "name": "RetailFlow ERP & POS",
+  "description": "A high-performance Retail Shop Management system featuring a real-time POS, inventory tracking, sales analytics, and automated reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
